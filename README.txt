@@ -63,12 +63,3 @@ InSchool/
    conn = New MySqlConnection("server=localhost;user id=root;password=;database=aplikasi_pendaftaran")
    ```
 6. Jalankan project (`F5`) dari Visual Studio.
-
-## Catatan
-
-- Connection string saat ini menggunakan user `root` tanpa password (default XAMPP/Laragon). **Jangan gunakan kredensial produksi secara hardcode** — pertimbangkan memindahkan konfigurasi ini ke `App.config` agar lebih aman dan fleksibel.
-- Pastikan **MySQL Connector/ODBC atau driver MySQL** terpasang di komputer yang menjalankan aplikasi.
-
-## Lisensi
-
-Belum ditentukan. Tambahkan file `LICENSE` sesuai kebutuhan (misalnya MIT) jika ingin membuat proyek ini open source.
